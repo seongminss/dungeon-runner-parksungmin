@@ -16,12 +16,12 @@ namespace Game.Core
             lastGrade = JudgeGrade(clearTime);
 
             // --- 보상 계산 ---
-            lastReward = CalculrateReward(coin, bossKillCount, diff, isEvent, lastGrade);
+            lastReward = CalculateReward(coin, bossKillCount, diff, isEvent, lastGrade);
             
             return lastReward;
         }
 
-        public int CalculrateReward(int coin, int bossKillCount, int diff, bool isEvent, string grade) {
+        public int CalculateReward(int coin, int bossKillCount, int diff, bool isEvent, string grade) {
             int reward = coin * 10 + bossKillCount * 50;
             if (diff == 2) reward = (int)(reward * 1.2f);
             if (diff == 3) reward = (int)(reward * 1.5f);
